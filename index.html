@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kyle M. Moraga | IT Specialist II Portfolio</title>
+    <!-- Basic Framework: FontAwesome for Technical Icons -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- High-End Glass Nav Menu -->
+    <nav class="navbar glass">
+        <div class="logo">KYLE<span>.</span></div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#certs">Certifications</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Home/Hero Section -->
+    <section id="home" class="hero">
+        <div class="main-container">
+            <!-- Left Panel: Profile and Summary -->
+            <div class="hero-profile glass">
+                <!-- IMPORTANT: Link to imported profile image -->
+                <img src="profile.png" alt="Kyle M. Moraga" class="profile-img">
+                <h1>Kyle M. Moraga</h1>
+                <p class="title">IT Specialist II / IT Support</p>
+                <p class="tagline">Purok 2, Brgy. San Benito, Alaminos, Laguna</p>
+                <div class="quick-contact">
+                    <p><i class="fas fa-envelope"></i> kmoraga1999@gmail.com</p>
+                    <p><i class="fas fa-phone"></i> +63 9 9667690566</p>
+                </div>
+            </div>
+
+            <!-- Right Panel: Career Overview & Skills -->
+            <div class="hero-details glass">
+                <h2>Career Overview</h2>
+                <p>Resourceful applicant with proven skills in system support, troubleshooting, and network maintenance. Experienced in customer service as a Service Crew, bringing strong communication, teamwork, and problem-solving abilities to every role.</p>
+                
+                <h3>Key Skills</h3>
+                <div class="skills-grid">
+                    <div class="skill-tag">Python</div>
+                    <div class="skill-tag">Networking</div>
+                    <div class="skill-tag">SQL</div>
+                    <div class="skill-tag">TCP/IP</div>
+                    <div class="skill-tag">Troubleshooting</div>
+                    <div class="skill-tag">Hardware Support</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="section">
+        <h2 class="section-title">Professional Path</h2>
+        <div class="experience-grid">
+            <div class="experience-card glass">
+                <h3>IT Specialist II (OJT)</h3>
+                <span class="company">STI College - Lipa City | 2022-2023</span>
+                <ul>
+                    <li>Assisted in network troubleshooting and maintenance for 200+ student and faculty users.</li>
+                    <li>Provided hardware/software support, improving system uptime by 15%.</li>
+                    <li>Collaborated with IT team to streamline data backup processes.</li>
+                </ul>
+            </div>
+            <div class="experience-card glass">
+                <h3>Service Crew</h3>
+                <span class="company">Jollibee Food Corporation | 2016-2017</span>
+                <p>Handled customer complaints professionally, managed POS operations, and food safety standards.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section id="certs" class="section">
+        <h2 class="section-title">Credentials</h2>
+        <div class="cert-container glass">
+            <!-- IMPORTANT: Link to imported certificate image -->
+            <img src="certificate.png" alt="Basic Cybersecurity Certificate" class="cert-image">
+            <div class="cert-details">
+                <h3>Basic Cybersecurity Seminar</h3>
+                <p>Issued By: The Fence Defense Training Services Inc.</p>
+                <p>San Juan Brgy TukTukan, Guiguinto Bulacan 3015.</p>
+                <span class="cert-date">Conducted: 18th April 2026</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section with Zip Code -->
+    <section id="contact" class="section">
+        <div class="contact-card glass">
+            <h2>Let's Collaborate</h2>
+            <form>
+                <div class="form-row">
+                    <input type="text" placeholder="Full Name" required>
+                    <input type="text" placeholder="Email Address" required>
+                </div>
+                <div class="form-row">
+                    <input type="text" placeholder="Subject" required>
+                    <!-- specific request: Zip Code field (based on your Alaminos location, 4001) -->
+                    <input type="text" placeholder="Zip Code (e.g., 4001)" value="4001" readonly class="readonly-field">
+                </div>
+                <textarea placeholder="Your Message..." rows="5"></textarea>
+                <button type="submit" class="btn primary-btn">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="glass">
+        <p>© 2026 Kyle Moraga | Designed for Spck Editor</p>
+    </footer>
+
+</body>
+</html>
